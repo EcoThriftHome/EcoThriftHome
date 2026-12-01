@@ -165,7 +165,7 @@
 # done: spring energy checklist prepare your home for cooling season
 # done: how to keep upstairs cool when downstairs is cold summer fix
 # done: best way to heat a garage workshop in winter cheaply
-holiday lights LED vs incandescent christmas lighting costs
+# done: holiday lights LED vs incandescent christmas lighting costs
 how to prepare pipes for a freeze and avoid costly damage
 humidity and thermostat settings why 68 feels warmer with a humidifier
 heat wave survival guide keep cool without breaking the bank
