@@ -167,7 +167,7 @@
 # done: best way to heat a garage workshop in winter cheaply
 # done: holiday lights LED vs incandescent christmas lighting costs
 # done: how to prepare pipes for a freeze and avoid costly damage
-humidity and thermostat settings why 68 feels warmer with a humidifier
+# done: humidity and thermostat settings why 68 feels warmer with a humidifier
 heat wave survival guide keep cool without breaking the bank
 
 # ── EV & GARAGE ───────────────────────────────────────────────
