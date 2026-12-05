@@ -168,7 +168,7 @@
 # done: holiday lights LED vs incandescent christmas lighting costs
 # done: how to prepare pipes for a freeze and avoid costly damage
 # done: humidity and thermostat settings why 68 feels warmer with a humidifier
-heat wave survival guide keep cool without breaking the bank
+# done: heat wave survival guide keep cool without breaking the bank
 
 # ── EV & GARAGE ───────────────────────────────────────────────
 how much does it cost to charge an electric car at home
