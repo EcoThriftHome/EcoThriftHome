@@ -171,7 +171,7 @@
 # done: heat wave survival guide keep cool without breaking the bank
 
 # ── EV & GARAGE ───────────────────────────────────────────────
-how much does it cost to charge an electric car at home
+# done: how much does it cost to charge an electric car at home
 level 1 vs level 2 EV charging which makes sense at home
 charging an EV on time of use rates save hundreds per year
 
