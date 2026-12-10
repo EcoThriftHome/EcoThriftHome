@@ -172,7 +172,7 @@
 
 # ── EV & GARAGE ───────────────────────────────────────────────
 # done: how much does it cost to charge an electric car at home
-level 1 vs level 2 EV charging which makes sense at home
+# done: level 1 vs level 2 EV charging which makes sense at home
 charging an EV on time of use rates save hundreds per year
 
 # ── MYTHS & MONEY ─────────────────────────────────────────────
