@@ -176,7 +176,7 @@
 # done: charging an EV on time of use rates save hundreds per year
 
 # ── MYTHS & MONEY ─────────────────────────────────────────────
-does turning off lights when leaving a room really matter
+# done: does turning off lights when leaving a room really matter
 is it cheaper to keep your house at one temperature all day myth
 do energy saving devices from TV ads actually work scam check
 time of use electricity plans how to shift usage and save
