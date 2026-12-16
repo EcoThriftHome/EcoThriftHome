@@ -178,7 +178,7 @@
 # ── MYTHS & MONEY ─────────────────────────────────────────────
 # done: does turning off lights when leaving a room really matter
 # done: is it cheaper to keep your house at one temperature all day myth
-do energy saving devices from TV ads actually work scam check
+# done: do energy saving devices from TV ads actually work scam check
 time of use electricity plans how to shift usage and save
 does a dirty AC filter really raise your bill the actual numbers
 should you turn off your water heater when on vacation
