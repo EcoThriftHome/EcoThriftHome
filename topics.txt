@@ -182,7 +182,7 @@
 # done: time of use electricity plans how to shift usage and save
 # done: does a dirty AC filter really raise your bill the actual numbers
 # done: should you turn off your water heater when on vacation
-phantom load audit find every vampire device in your home
+# done: phantom load audit find every vampire device in your home
 how to read your electric meter and catch billing errors
 prepaid electricity plans pros cons and hidden costs
 
