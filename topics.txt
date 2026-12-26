@@ -184,7 +184,7 @@
 # done: should you turn off your water heater when on vacation
 # done: phantom load audit find every vampire device in your home
 # done: how to read your electric meter and catch billing errors
-prepaid electricity plans pros cons and hidden costs
+# done: prepaid electricity plans pros cons and hidden costs
 
 # ── BUYING GUIDES 2 ───────────────────────────────────────────
 best weatherstripping for doors and windows ranked by type
